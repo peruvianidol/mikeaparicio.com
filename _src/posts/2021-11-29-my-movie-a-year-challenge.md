@@ -1,5 +1,5 @@
 ---
-title: My Movie a Year Challenge
+title: My Movie a Year challenge
 description: "I watched one movie from each year since 1975."
 date: 2021-11-29
 thumbnail: "movie-a-year.png"

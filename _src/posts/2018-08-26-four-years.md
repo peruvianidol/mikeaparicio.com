@@ -1,5 +1,5 @@
 ---
-title: Four Years
+title: Four years
 description: It's been awhile.
 date: 2018-08-26
 thumbnail: olivia-foot.jpg

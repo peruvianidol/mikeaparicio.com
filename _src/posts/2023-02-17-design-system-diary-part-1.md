@@ -1,5 +1,5 @@
 ---
-title: "Design System Diary (Part 1)"
+title: "Design system diary"
 description: Chronicling the start of a new design system.
 date: 2023-02-17
 thumbnail: drake-roadmap.png

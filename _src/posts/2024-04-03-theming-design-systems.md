@@ -1,5 +1,5 @@
 ---
-title: Theming Design Systems
+title: Theming design systems
 description: A look at Pit Viper's theme system.
 date: 2024-04-03
 thumbnail: pv-theming.png

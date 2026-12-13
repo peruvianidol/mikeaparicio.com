@@ -1,5 +1,5 @@
 ---
-title: Reframing Design Systems
+title: Reframing design systems
 description: Thoughts on removing product decisions from your system.
 date: 2022-11-26
 thumbnail: atoms-and-molecules.png

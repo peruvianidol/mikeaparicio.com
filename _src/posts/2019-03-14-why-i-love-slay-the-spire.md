@@ -1,5 +1,5 @@
 ---
-title: Why I Love Slay the Spire
+title: Why I love Slay the Spire
 description: My latest video game obsession is killing my productivity.
 date: 2019-03-14
 thumbnail: slay-the-spire-boss.jpg

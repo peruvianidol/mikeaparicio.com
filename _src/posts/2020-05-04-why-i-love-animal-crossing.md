@@ -1,5 +1,5 @@
 ---
-title: Why I Love Animal Crossing
+title: Why I love Animal Crossing
 description: A small comfort amidst a pandemic.
 date: 2020-05-04
 thumbnail: quarantine-crew--thumbnail.jpg

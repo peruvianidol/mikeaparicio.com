@@ -1,5 +1,5 @@
 ---
-title: Quarantine Diary 1
+title: Quarantine diary
 description: Notes from a pandemic.
 date: 2020-04-13
 thumbnail: quarantine-mike.jpg

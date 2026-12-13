@@ -1,5 +1,5 @@
 ---
-title: Why I Love Dark
+title: Why I love Dark
 description: The best show on Netflix you (probably) haven't seen.
 date: 2019-06-27
 thumbnail: dark.jpg

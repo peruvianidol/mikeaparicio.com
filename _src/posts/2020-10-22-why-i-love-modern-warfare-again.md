@@ -1,5 +1,5 @@
 ---
-title: Why I Love Modern Warfare (Again)
+title: Why I love Modern Warfare (again)
 description: Once more into the fray.
 date: 2020-10-22
 thumbnail: modern-warfare-thumb.jpg

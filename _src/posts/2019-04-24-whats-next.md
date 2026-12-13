@@ -1,5 +1,5 @@
 ---
-title: What's Next?
+title: What's next?
 description: Am I having a mid-life crisis?
 date: 2019-04-24
 thumbnail: offsite.jpg

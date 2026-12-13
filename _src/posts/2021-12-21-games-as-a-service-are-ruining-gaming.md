@@ -1,5 +1,5 @@
 ---
-title: "Games as a Service are Ruining Gaming"
+title: "Games as a service are ruining gaming"
 description: I'm exhausted by the daily grind of video game chores.
 date: 2021-12-21
 thumbnail: croc-sauce.png

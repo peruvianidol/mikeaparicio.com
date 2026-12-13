@@ -1,5 +1,5 @@
 ---
-title: Don't Let Your Engineering Team Bleed Out
+title: Don't let your engineering team bleed out
 description: Thoughts on being a CSS medic.
 date: 2019-05-16
 thumbnail: is-this-a-div.jpg

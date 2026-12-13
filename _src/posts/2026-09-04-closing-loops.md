@@ -1,5 +1,5 @@
 ---
-title: "Closing Loops"
+title: "Closing loops"
 description: Establishing routines helped me all but eliminate procrastination.
 date: 2026-09-04
 thumbnail: loops-kitchen.jpg

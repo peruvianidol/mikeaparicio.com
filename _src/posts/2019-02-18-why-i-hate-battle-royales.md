@@ -1,5 +1,5 @@
 ---
-title: Why I Hate Battle Royales
+title: Why I hate battle royales
 description: The latest trend in video games is not for me.
 date: 2019-02-18
 thumbnail: apex-legends-selfie.jpg

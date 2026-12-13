@@ -1,5 +1,5 @@
 ---
-title: It's Your Website
+title: It's your website
 description: "No one cares about your stack."
 date: 2021-11-24
 thumbnail: "all-of-our-website.jpg"

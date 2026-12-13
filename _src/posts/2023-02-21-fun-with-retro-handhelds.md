@@ -1,5 +1,5 @@
 ---
-title: "Fun with Retro Handhelds"
+title: "Fun with retro handhelds"
 description: An incomplete guide to playing your favorite childhood games on the go.
 date: 2023-02-21
 thumbnail: retro-handhelds.jpg

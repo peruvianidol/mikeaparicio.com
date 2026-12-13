@@ -1,5 +1,5 @@
 ---
-title: Should Painters Sculpt?
+title: Should painters sculpt?
 description: In which I ponder that age old question.
 date: 2018-10-17
 thumbnail: ronaldo-and-bust.png

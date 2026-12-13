@@ -1,5 +1,5 @@
 ---
-title: Our Dear Geno
+title: Our dear Geno
 description: Heartbroken.
 date: 2023-03-26
 thumbnail: geno-1.jpg

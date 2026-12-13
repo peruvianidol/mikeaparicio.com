@@ -1,5 +1,5 @@
 ---
-title: Design System Advice
+title: Design system advice
 description: 5 tips for working on design systems.
 date: 2022-12-12
 thumbnail: clarity-2022.jpg

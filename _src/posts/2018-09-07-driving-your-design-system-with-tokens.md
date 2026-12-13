@@ -1,5 +1,5 @@
 ---
-title: Driving Your Design System with Tokens
+title: Driving your design system with tokens
 description: Design tokens are the key to a maintainable, cross-platform design system.
 date: 2018-09-07
 thumbnail: blind-men-elephant.jpg

@@ -1,5 +1,5 @@
 ---
-title: My Year of Film
+title: My year of film
 description: My attempt to watch one film per day in 2020.
 date: 2020-01-31
 thumbnail: waves-mini.jpg
