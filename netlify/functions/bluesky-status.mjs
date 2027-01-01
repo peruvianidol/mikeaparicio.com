@@ -7,6 +7,36 @@
 
 const BLUESKY_HANDLE = "peruvianidol.com";
 
+// Resolve a did:plc to its PDS host so we can link the raw video blob (an MP4).
+// The AppView only exposes HLS playlists, which Firefox/Chrome desktop can't play natively.
+async function resolvePds(did) {
+  if (!did?.startsWith("did:plc:")) return null;
+  try {
+    const res = await fetch(`https://plc.directory/${did}`);
+    if (!res.ok) return null;
+    const doc = await res.json();
+    return doc.service?.find((s) => s.id === "#atproto_pds")?.serviceEndpoint ?? null;
+  } catch {
+    return null;
+  }
+}
+
+let pdsHost = null;
+
+function toVideo(view, did) {
+  const isGif = view.presentation === "gif";
+  return {
+    thumbnail: view.thumbnail ?? null,
+    alt: view.alt ?? '',
+    width: view.aspectRatio?.width,
+    height: view.aspectRatio?.height,
+    gif: isGif,
+    src: isGif && pdsHost && view.cid
+      ? `${pdsHost}/xrpc/com.atproto.sync.getBlob?did=${encodeURIComponent(did)}&cid=${encodeURIComponent(view.cid)}`
+      : null,
+  };
+}
+
 export const handler = async (event) => {
   const limit = Math.min(parseInt(event.queryStringParameters?.limit ?? "3", 10), 20);
 
@@ -19,9 +49,16 @@ export const handler = async (event) => {
 
     const json = await res.json();
 
-    const posts = json.feed
+    const ownPosts = json.feed
       .filter((item) => !item.reason && item.post.author.handle === BLUESKY_HANDLE)
-      .slice(0, limit)
+      .slice(0, limit);
+
+    const hasGif = ownPosts.some(({ post: { embed } }) =>
+      (embed?.presentation ?? embed?.media?.presentation) === "gif"
+    );
+    pdsHost = hasGif ? await resolvePds(ownPosts[0].post.author.did) : null;
+
+    const posts = ownPosts
       .map((item) => {
         const embed = item.post.embed;
 
@@ -39,7 +76,7 @@ export const handler = async (event) => {
 
           // Video / GIF (Bluesky converts GIFs to video)
           if (embed.$type === "app.bsky.embed.video#view") {
-            video = { thumbnail: embed.thumbnail ?? null, alt: embed.alt ?? '', width: embed.aspectRatio?.width, height: embed.aspectRatio?.height };
+            video = toVideo(embed, item.post.author.did);
           }
 
           // Quote post (with optional images/link card on the quoted post)
@@ -90,7 +127,7 @@ export const handler = async (event) => {
               images = embed.media.images.map((img) => ({ thumb: img.thumb, alt: img.alt ?? '', width: img.aspectRatio?.width, height: img.aspectRatio?.height }));
             }
             if (embed.media?.$type === "app.bsky.embed.video#view") {
-              video = { thumbnail: embed.media.thumbnail ?? null, alt: embed.media.alt ?? '', width: embed.media.aspectRatio?.width, height: embed.media.aspectRatio?.height };
+              video = toVideo(embed.media, item.post.author.did);
             }
             const quoteRecord = embed.record?.record;
             if (quoteRecord) {

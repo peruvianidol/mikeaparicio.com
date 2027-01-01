@@ -91,7 +91,11 @@
         </div>`
       : '';
 
-    const videoHtml = post.video?.thumbnail
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const videoDims = post.video?.width && post.video?.height ? ` style="aspect-ratio: ${post.video.width} / ${post.video.height}"` : '';
+    const videoHtml = post.video?.gif && post.video.src
+      ? `<video src="${post.video.src}"${post.video.thumbnail ? ` poster="${post.video.thumbnail}"` : ''}${videoDims} ${reduceMotion ? 'controls' : 'autoplay'} loop muted playsinline preload="metadata" aria-label="${escapeAttr(post.video.alt)}"></video>`
+      : post.video?.thumbnail
       ? `<a href="${post.url}" target="_blank" rel="noopener"><img src="${post.video.thumbnail}" alt="${escapeAttr(post.video.alt)}" loading="lazy"${post.video.width && post.video.height ? ` width="${post.video.width}" height="${post.video.height}"` : ''}></a>`
       : '';
 
