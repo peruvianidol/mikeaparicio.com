@@ -86,6 +86,7 @@ export default function(eleventyConfig) {
   eleventyConfig.addShortcode("image", imageShortcode);
   eleventyConfig.addShortcode("video", videoShortcode);
   eleventyConfig.addShortcode("icon", iconShortcode);
+  eleventyConfig.addShortcode("year", () => `${new Date().getFullYear()}`);
 
   eleventyConfig.addCollection("posts", collection => {
     return [...collection.getFilteredByGlob("_src/posts/**/*")].reverse();

@@ -43,7 +43,9 @@
   text-box-trim: trim-start;
   transform: translateY(3px);
 }
-
+.ma-text-balance {
+  text-wrap: balance;
+}
 .ma-border-bottom {
   border-block-end: 1px solid var(--color-border, #{$color-border});
 }
